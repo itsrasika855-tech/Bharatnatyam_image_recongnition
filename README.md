@@ -1,0 +1,1 @@
+This project about bharatnatyam hand recongnition system using machine learning.
